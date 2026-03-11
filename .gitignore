@@ -1,0 +1,20 @@
+# Terraform state — never commit
+*.tfstate
+*.tfstate.backup
+.terraform/
+tfplan
+
+# Sensitive var files
+*.tfvars          # if you want to exclude all
+# OR be specific:
+dev.tfvars
+test.tfvars
+prod.tfvars
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
